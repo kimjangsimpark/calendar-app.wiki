@@ -1,7 +1,7 @@
 커밋 메시지 통일을 위한 컨벤션 입니다.
 
-#Head (requried)
+# Head (requried)
 
-#Body (optional)
+# Body (optional)
 
-#Footer (optional)
+# Footer (optional)
