@@ -2,9 +2,9 @@
 
 # 예시
 ```text
-feat: Add eslint formater before commit
+feat: Add login process
 
-커밋 전에 혹시라도 포맷팅이 안된 파일을 업로드 할 수 있어서 추가함.
+로그인 기능을 원하는 사용자들이 많아서 추가하였음.
 
 Resolves: #123
 See also: #456, #332
